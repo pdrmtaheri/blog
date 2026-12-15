@@ -11,7 +11,7 @@ I see a new 'built for agents' product every day I open X. Agents are now so goo
 
 These models are going to get better and better. Recently, [harnesses](https://arxiv.org/abs/2612.02442) and [memory systems](https://arxiv.org/abs/2610.29823) have been added to the long list of elaborate designs that have fallen prey to the [Bitter Lesson](https://en.wikipedia.org/wiki/Bitter_lesson).
 
-At this point I don't see a need for building anything for agents. Instead, we should focus on building for humans.
+At this point I don't see a need for building anything for agents. Instead, we should focus on building for humans, as we've always done.
 
 Humans, unlike agents, have limited attention spans, can't multi-task, and run out of cognitive energy and time. And none of this is going to change because there is no Human 2.0 coming soon.
 
