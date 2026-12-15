@@ -13,20 +13,20 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "@playform/compress": "^0.2.5",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@playform/compress": "^0.2.6",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
-    "satori": "^0.63.2",
-    "sharp": "^0.35.5",
+    "astro": "^7.5.1",
+    "satori": "^0.65.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5"
   },
-  "packageManager": "pnpm@12.22.0+sha512.894940a3d9a57dfa6fd373990fb4e41e09c2f2d76d982ed1d75275d39267f988fb4e2d40900cbe9921c68d97c67aa1a1096d276633db248f7b34927ac9ddb7a4",
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "subset-font": "^2.9.0",
+    "subset-font": "^2.10.0",
     "typescript": "^6.0.3"
   }
 }
